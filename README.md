@@ -78,6 +78,10 @@ All random numbers come from `numpy.random.default_rng` with fixed seeds (load: 
 reproduces the results exactly on the same software versions (see `results/run_info.json`); tiny last-digit
 differences are possible with other solver versions.
 
+## License
+
+The code is released under the MIT License (see `LICENSE`). Third-party data keep their own terms (below).
+
 ## Data sources and terms
 
 - PV data: PVGIS, © European Union (JRC Photovoltaic Geographical Information System, https://re.jrc.ec.europa.eu/pvg_tools/). PVGIS data may be reused with acknowledgement of the source.
