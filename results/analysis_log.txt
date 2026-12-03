@@ -1,0 +1,144 @@
+{
+  "references": {
+    "NB_cost": 16695.77707281886,
+    "PI_cost": 10455.88230175904,
+    "RB_cost": 12144.631468149291,
+    "value_of_storage": 6239.8947710598195,
+    "RB_regret": 1688.749166390251,
+    "RB_norm_pct": 27.063744315409732,
+    "RB_norm_ci": [
+      19.105094625804576,
+      34.900591726746
+    ]
+  },
+  "H1_pairs_significant": {
+    "DA": 14,
+    "MPC": 14
+  },
+  "H1_pairs_total": 15,
+  "H1_pairs_significant_holm": {
+    "DA": 14,
+    "MPC": 14
+  },
+  "H3_all_significant_holm": true,
+  "claims_check_20_settings": {
+    "n_cases": 20,
+    "over_costlier_than_under": 20,
+    "under_is_cheapest": 20,
+    "timing_worst_for_DA": 10,
+    "n_DA_cases": 10,
+    "MPC_below_DA_all_families_all_cases": true
+  },
+  "H1_regret_range_DA_pct": [
+    7.230627456655805,
+    18.941887305398804
+  ],
+  "H1_regret_range_MPC_pct": [
+    2.217059230806005,
+    10.031845965169152
+  ],
+  "H3_all_families_MPC_better": true,
+  "H3_reduction_pct": {
+    "white": 57.2,
+    "ar1": 40.5,
+    "daily": 38.6,
+    "over": 19.4,
+    "under": 69.3,
+    "timing": 60.3
+  },
+  "E3_rank_reversal_example": {
+    "low_mae": {
+      "family": "timing",
+      "nMAE_pct": 14.441000000000004,
+      "DA_norm_pct": 35.54917675140245
+    },
+    "high_mae": {
+      "family": "under",
+      "nMAE_pct": 16.477,
+      "DA_norm_pct": 20.59067100419637
+    }
+  },
+  "bootstrap": "moving-block, 7-day blocks, 2000 resamples",
+  "H1_pairs_significant_iid_bootstrap": {
+    "DA": 14,
+    "MPC": 14
+  },
+  "E5_split": "chronological: tune Jan-Jun, test Jul-Dec",
+  "E5_theta_star": {
+    "DA": [
+      0.15,
+      0.15,
+      0.15,
+      0.1,
+      0.1,
+      0.15,
+      0.15,
+      0.15,
+      0.15
+    ],
+    "MPC": [
+      0.25,
+      0.25,
+      0.25,
+      0.2,
+      0.2,
+      0.25,
+      0.2,
+      0.2,
+      0.2
+    ]
+  },
+  "E5_mean_regret_change_pct": {
+    "DA": -13.384509468714846,
+    "MPC": -38.41507250275972
+  },
+  "E5_mean_regret_change_pct_odd_even": {
+    "DA": -12.968632082910997,
+    "MPC": -39.54542767996674
+  }
+}
+   family                label  nMAE_pct  nRMSE_pct  nME_pct  daily_energy_err_kwh  DA_regret  DA_regret_lo  DA_regret_hi  DA_norm_pct  DA_norm_lo  DA_norm_hi  MPC_regret  MPC_regret_lo  MPC_regret_hi  MPC_norm_pct  MPC_norm_lo  MPC_norm_hi
+0   white          White noise       8.0      11.64     0.31                 32.52     707.98        642.75        781.73        11.35       10.30       12.53      303.02         274.30         332.17          4.86         4.40         5.32
+1     ar1     Correlated (AR1)       8.0      11.62     0.26                 80.95     650.95        591.17        714.58        10.43        9.47       11.45      387.15         349.38         427.45          6.20         5.60         6.85
+2   daily            Day-level       8.0      11.68    -0.12                 93.38     641.07        579.60        704.73        10.27        9.29       11.29      393.62         351.23         433.98          6.31         5.63         6.95
+3    over   Over-forecast bias       8.0      10.45     8.00                 93.38     776.19        703.41        848.99        12.44       11.27       13.61      625.98         561.92         686.43         10.03         9.01        11.00
+4   under  Under-forecast bias       8.0      10.47    -8.00                 93.38     451.18        399.20        501.61         7.23        6.40        8.04      138.34         103.19         168.80          2.22         1.65         2.71
+5  timing         Timing shift       8.0      10.45    -0.17                  1.95    1181.95       1049.17       1323.93        18.94       16.81       21.22      469.14         416.67         526.85          7.52         6.68         8.44
+                 metric policy  spearman  p_value  kendall  discordant_pairs_pct
+0              nMAE_pct     DA     0.940    0.000    0.792                10.384
+1              nMAE_pct    MPC     0.822    0.000    0.632                18.424
+2             nRMSE_pct     DA     0.924    0.000    0.763                11.831
+3             nRMSE_pct    MPC     0.799    0.000    0.600                19.997
+4           abs_nME_pct     DA     0.199    0.002    0.158                42.106
+5           abs_nME_pct    MPC     0.283    0.000    0.221                38.954
+6        price_wMAE_pct     DA     0.950    0.000    0.809                 9.540
+7        price_wMAE_pct    MPC     0.829    0.000    0.640                17.992
+8  daily_energy_err_kwh     DA     0.411    0.000    0.385                30.767
+9  daily_energy_err_kwh    MPC     0.520    0.000    0.417                29.163
+            config  value_of_storage  RB_norm_pct  DA_white  MPC_white  DA_ar1  MPC_ar1  DA_daily  MPC_daily  DA_over  MPC_over  DA_under  MPC_under  DA_timing  MPC_timing  DA_kendall_vs_base  MPC_kendall_vs_base
+0             base            6239.9         27.1      11.3        4.9    10.4      6.2      10.3        6.3     12.4      10.0       7.2        2.2       18.9         7.5                 1.0                  1.0
+1      tariff=flat            2018.4         48.6      30.4        7.1    29.5      8.9      29.5        9.4     39.5      16.8      18.5        0.0       39.5         9.6                 1.0                  1.0
+2  tariff=TOU-high            9130.7         29.4       7.9        3.6     7.1      4.1       6.9        4.0      8.8       7.4       4.8        0.5       14.0         5.6                 1.0                  0.9
+3    battery=75kWh            3294.1         28.5      13.5        5.6    12.7      6.9      12.4        6.8     12.0       9.5      10.6        2.0       27.2        10.7                 0.6                  0.7
+4   battery=300kWh            9277.7         37.6      11.1        1.9     9.6      2.9       9.5        3.4     14.0       4.1       4.4        0.9       15.2         1.6                 1.0                  0.6
+5      feedin=0.00            7964.3         20.6      13.4        6.9    13.2      9.0      13.4        9.5     15.8      12.4       9.6        4.9       21.6        11.9                 0.7                  1.0
+6      feedin=0.08            5417.1         35.7       9.9        4.4     8.6      4.9       8.2        4.7     10.7       8.7       5.5        0.4       16.5         6.2                 1.0                  0.9
+            split family  seed policy  theta_star  test_regret_theta0  test_regret_star  test_norm_theta0  test_norm_star  test_nMAE_theta0  test_nMAE_star  regret_change_pct
+0   chronological    ar1     1     DA        0.15              309.99            283.78              9.97            9.13              7.84            8.39              -8.45
+1   chronological    ar1     1    MPC        0.25              173.83            121.20              5.59            3.90              7.84            9.89             -30.27
+2   chronological    ar1     2     DA        0.15              321.61            269.87             10.35            8.68              7.82            7.73             -16.09
+3   chronological    ar1     2    MPC        0.25              190.39            122.21              6.13            3.93              7.82            9.08             -35.81
+4   chronological    ar1     3     DA        0.15              283.50            235.42              9.12            7.57              7.64            7.38             -16.96
+5   chronological    ar1     3    MPC        0.25              172.79             97.30              5.56            3.13              7.64            8.77             -43.69
+6   chronological  daily     1     DA        0.10              304.30            288.86              9.79            9.29              7.94            8.11              -5.07
+7   chronological  daily     1    MPC        0.20              179.61            141.01              5.78            4.54              7.94            9.21             -21.49
+8   chronological  daily     2     DA        0.10              332.33            290.68             10.69            9.35              8.31            7.84             -12.54
+9   chronological  daily     2    MPC        0.20              197.51            135.33              6.35            4.35              8.31            8.47             -31.48
+10  chronological  daily     3     DA        0.15              285.29            258.86              9.18            8.33              7.45            7.72              -9.26
+11  chronological  daily     3    MPC        0.25              186.81            126.37              6.01            4.07              7.45            9.13             -32.35
+12  chronological  white     1     DA        0.15              344.18            286.16             11.07            9.21              7.79            7.75             -16.86
+13  chronological  white     1    MPC        0.20              148.57             72.01              4.78            2.32              7.79            8.29             -51.53
+14  chronological  white     2     DA        0.15              312.23            259.63             10.05            8.35              7.56            7.59             -16.84
+15  chronological  white     2    MPC        0.20              136.84             64.26              4.40            2.07              7.56            8.15             -53.04
+16  chronological  white     3     DA        0.15              344.28            280.97             11.08            9.04              7.83            7.75             -18.39
+17  chronological  white     3    MPC        0.20              135.13             72.88              4.35            2.34              7.83            8.25             -46.07

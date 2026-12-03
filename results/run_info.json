@@ -1,0 +1,192 @@
+{
+  "runtime_s": 779.9,
+  "python": "3.14.0 (main, Oct  7 2025, 09:34:52) [Clang 17.0.0 (clang-1700.0.13.3)]",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "pandas": "3.1.2",
+  "n_runs": 461,
+  "pvgis_inputs": {
+    "location": {
+      "latitude": 40.41,
+      "longitude": 49.87,
+      "elevation": 22.0
+    },
+    "meteo_data": {
+      "radiation_db": "PVGIS-SARAH3",
+      "meteo_db": "ERA5",
+      "year_min": 2020,
+      "year_max": 2020,
+      "use_horizon": true,
+      "horizon_db": null,
+      "horizon_data": "DEM-calculated"
+    },
+    "mounting_system": {
+      "fixed": {
+        "slope": {
+          "value": 30,
+          "optimal": false
+        },
+        "azimuth": {
+          "value": 0,
+          "optimal": false
+        },
+        "type": "free-standing"
+      }
+    },
+    "pv_module": {
+      "technology": "c-Si",
+      "peak_power": 100.0,
+      "system_loss": 14.0
+    }
+  },
+  "configs": {
+    "base": {
+      "name": "base",
+      "tariff": {
+        "name": "TOU",
+        "offpeak": 0.08,
+        "midpeak": 0.14,
+        "peak": 0.26,
+        "feed_in": 0.05
+      },
+      "battery": {
+        "capacity_kwh": 150.0,
+        "p_ch_max_kw": 50.0,
+        "p_dis_max_kw": 50.0,
+        "eta_ch": 0.95,
+        "eta_dis": 0.95,
+        "soc_min": 0.1,
+        "soc_max": 0.9,
+        "soc_init": 0.5,
+        "deg_cost": 0.015
+      }
+    },
+    "tariff=flat": {
+      "name": "tariff=flat",
+      "tariff": {
+        "name": "flat",
+        "offpeak": 0.15,
+        "midpeak": 0.15,
+        "peak": 0.15,
+        "feed_in": 0.05
+      },
+      "battery": {
+        "capacity_kwh": 150.0,
+        "p_ch_max_kw": 50.0,
+        "p_dis_max_kw": 50.0,
+        "eta_ch": 0.95,
+        "eta_dis": 0.95,
+        "soc_min": 0.1,
+        "soc_max": 0.9,
+        "soc_init": 0.5,
+        "deg_cost": 0.015
+      }
+    },
+    "tariff=TOU-high": {
+      "name": "tariff=TOU-high",
+      "tariff": {
+        "name": "TOU-high",
+        "offpeak": 0.05,
+        "midpeak": 0.13,
+        "peak": 0.32,
+        "feed_in": 0.05
+      },
+      "battery": {
+        "capacity_kwh": 150.0,
+        "p_ch_max_kw": 50.0,
+        "p_dis_max_kw": 50.0,
+        "eta_ch": 0.95,
+        "eta_dis": 0.95,
+        "soc_min": 0.1,
+        "soc_max": 0.9,
+        "soc_init": 0.5,
+        "deg_cost": 0.015
+      }
+    },
+    "battery=75kWh": {
+      "name": "battery=75kWh",
+      "tariff": {
+        "name": "TOU",
+        "offpeak": 0.08,
+        "midpeak": 0.14,
+        "peak": 0.26,
+        "feed_in": 0.05
+      },
+      "battery": {
+        "capacity_kwh": 75.0,
+        "p_ch_max_kw": 25.0,
+        "p_dis_max_kw": 25.0,
+        "eta_ch": 0.95,
+        "eta_dis": 0.95,
+        "soc_min": 0.1,
+        "soc_max": 0.9,
+        "soc_init": 0.5,
+        "deg_cost": 0.015
+      }
+    },
+    "battery=300kWh": {
+      "name": "battery=300kWh",
+      "tariff": {
+        "name": "TOU",
+        "offpeak": 0.08,
+        "midpeak": 0.14,
+        "peak": 0.26,
+        "feed_in": 0.05
+      },
+      "battery": {
+        "capacity_kwh": 300.0,
+        "p_ch_max_kw": 100.0,
+        "p_dis_max_kw": 100.0,
+        "eta_ch": 0.95,
+        "eta_dis": 0.95,
+        "soc_min": 0.1,
+        "soc_max": 0.9,
+        "soc_init": 0.5,
+        "deg_cost": 0.015
+      }
+    },
+    "feedin=0.00": {
+      "name": "feedin=0.00",
+      "tariff": {
+        "name": "TOU",
+        "offpeak": 0.08,
+        "midpeak": 0.14,
+        "peak": 0.26,
+        "feed_in": 0.0
+      },
+      "battery": {
+        "capacity_kwh": 150.0,
+        "p_ch_max_kw": 50.0,
+        "p_dis_max_kw": 50.0,
+        "eta_ch": 0.95,
+        "eta_dis": 0.95,
+        "soc_min": 0.1,
+        "soc_max": 0.9,
+        "soc_init": 0.5,
+        "deg_cost": 0.015
+      }
+    },
+    "feedin=0.08": {
+      "name": "feedin=0.08",
+      "tariff": {
+        "name": "TOU",
+        "offpeak": 0.08,
+        "midpeak": 0.14,
+        "peak": 0.26,
+        "feed_in": 0.08
+      },
+      "battery": {
+        "capacity_kwh": 150.0,
+        "p_ch_max_kw": 50.0,
+        "p_dis_max_kw": 50.0,
+        "eta_ch": 0.95,
+        "eta_dis": 0.95,
+        "soc_min": 0.1,
+        "soc_max": 0.9,
+        "soc_init": 0.5,
+        "deg_cost": 0.015
+      }
+    }
+  }
+}

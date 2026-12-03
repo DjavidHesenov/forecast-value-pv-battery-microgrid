@@ -1,0 +1,99 @@
+{
+  "references": {
+    "NB_cost": 16695.77707281886,
+    "PI_cost": 10455.88230175904,
+    "RB_cost": 12144.631468149291,
+    "value_of_storage": 6239.8947710598195,
+    "RB_regret": 1688.749166390251,
+    "RB_norm_pct": 27.063744315409732,
+    "RB_norm_ci": [
+      19.105094625804576,
+      34.900591726746
+    ]
+  },
+  "H1_pairs_significant": {
+    "DA": 14,
+    "MPC": 14
+  },
+  "H1_pairs_total": 15,
+  "H1_pairs_significant_holm": {
+    "DA": 14,
+    "MPC": 14
+  },
+  "H3_all_significant_holm": true,
+  "claims_check_20_settings": {
+    "n_cases": 20,
+    "over_costlier_than_under": 20,
+    "under_is_cheapest": 20,
+    "timing_worst_for_DA": 10,
+    "n_DA_cases": 10,
+    "MPC_below_DA_all_families_all_cases": true
+  },
+  "H1_regret_range_DA_pct": [
+    7.230627456655805,
+    18.941887305398804
+  ],
+  "H1_regret_range_MPC_pct": [
+    2.217059230806005,
+    10.031845965169152
+  ],
+  "H3_all_families_MPC_better": true,
+  "H3_reduction_pct": {
+    "white": 57.2,
+    "ar1": 40.5,
+    "daily": 38.6,
+    "over": 19.4,
+    "under": 69.3,
+    "timing": 60.3
+  },
+  "E3_rank_reversal_example": {
+    "low_mae": {
+      "family": "timing",
+      "nMAE_pct": 14.441000000000004,
+      "DA_norm_pct": 35.54917675140245
+    },
+    "high_mae": {
+      "family": "under",
+      "nMAE_pct": 16.477,
+      "DA_norm_pct": 20.59067100419637
+    }
+  },
+  "bootstrap": "moving-block, 7-day blocks, 2000 resamples",
+  "H1_pairs_significant_iid_bootstrap": {
+    "DA": 14,
+    "MPC": 14
+  },
+  "E5_split": "chronological: tune Jan-Jun, test Jul-Dec",
+  "E5_theta_star": {
+    "DA": [
+      0.15,
+      0.15,
+      0.15,
+      0.1,
+      0.1,
+      0.15,
+      0.15,
+      0.15,
+      0.15
+    ],
+    "MPC": [
+      0.25,
+      0.25,
+      0.25,
+      0.2,
+      0.2,
+      0.25,
+      0.2,
+      0.2,
+      0.2
+    ]
+  },
+  "E5_mean_regret_change_pct": {
+    "DA": -13.384509468714846,
+    "MPC": -38.41507250275972
+  },
+  "E5_mean_regret_change_pct_odd_even": {
+    "DA": -12.968632082910997,
+    "MPC": -39.54542767996674
+  }
+}

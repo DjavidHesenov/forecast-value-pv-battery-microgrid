@@ -1,0 +1,28 @@
+[1/5] simulations E1-E5
+baselines done in 2.5s
+461 forecast runs
+  25/461  51s
+  50/461  99s
+  75/461  126s
+  100/461  176s
+  125/461  203s
+  150/461  255s
+  175/461  284s
+  200/461  336s
+  225/461  390s
+  250/461  418s
+  275/461  473s
+  300/461  505s
+  325/461  558s
+  350/461  589s
+  375/461  643s
+  400/461  676s
+  425/461  728s
+  450/461  775s
+done in 780s
+[2/5] statistics
+[3/5] trained forecasters
+[4/5] figures
+[5/5] paper numbers
+done
+./run_all.sh   6115.60s user 87.47s system 718% cpu 14:23.89 total

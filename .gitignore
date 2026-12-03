@@ -1,0 +1,9 @@
+# Manuscript source (not published before the paper)
+manuscript_build/
+# Python / local
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+~$*

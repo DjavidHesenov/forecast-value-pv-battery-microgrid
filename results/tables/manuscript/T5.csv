@@ -1,0 +1,8 @@
+Configuration,Storage value (c.u.),RB,DA range,MPC range,Worst family (DA)
+"Base (TOU, 150 kWh, export 0.05)",6240,27.1,7.2–18.9,2.2–10.0,Timing error
+Flat tariff,2018,48.6,18.5–39.5,0.0–16.8,Timing error
+High-spread TOU,9131,29.4,4.8–14.0,0.5–7.4,Timing error
+Battery 75 kWh,3294,28.5,10.6–27.2,2.0–10.7,Timing error
+Battery 300 kWh,9278,37.6,4.4–15.2,0.9–4.1,Timing error
+Export price 0.00,7964,20.6,9.6–21.6,4.9–12.4,Timing error
+Export price 0.08,5417,35.7,5.5–16.5,0.4–8.7,Timing error

@@ -1,0 +1,36 @@
+{
+ "runs.csv": "identical",
+ "daily_runs.csv.gz": "identical",
+ "daily_baselines.csv.gz": "identical",
+ "tables/T3_main_8pct.csv": "identical",
+ "tables/T_sweep_levels.csv": "identical",
+ "tables/T4_rank_correlations.csv": "identical",
+ "tables/T5_sensitivity.csv": "identical",
+ "tables/T6_calibration.csv": "identical",
+ "tables/T6_calibration_odd_even.csv": "identical",
+ "ai/validation_2019.csv": "identical",
+ "ai/test_2020.csv": "identical",
+ "paper_numbers": {
+  "compared": 310,
+  "changed": {
+   "ai_ps_DA_ci": [
+    "1.9–3.5",
+    "1.9–3.6"
+   ],
+   "ai_abs_vs_qda_mpc_sig": [
+    "significant",
+    "not significant"
+   ]
+  },
+  "new_keys": [
+   "ai_ml_vs_pers_DA_sig",
+   "ai_ml_vs_pers_MPC_sig",
+   "ai_pers_nmae_exact",
+   "ai_ps_DA_sig",
+   "ai_ps_MPC_sig",
+   "ai_smart_nmae_exact",
+   "pairs_sig_holm_da",
+   "pairs_sig_holm_mpc"
+  ]
+ }
+}

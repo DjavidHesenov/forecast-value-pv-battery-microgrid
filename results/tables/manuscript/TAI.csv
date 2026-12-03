@@ -1,0 +1,7 @@
+Forecaster,nMAE,Bias,Day-ahead,MPC
+Persistence,11.3,0.0,17.0,10.4
+Smart persistence,11.3,0.0,14.3,9.8
+"GBT, squared error loss",10.5,−0.3,14.1,8.6
+"GBT, absolute loss",**9.7**,+0.7,**13.5**,8.8
+"GBT, quantile loss, q = 0.35",10.4,−3.6,14.3,**8.3**
+"GBT, quantile loss, q = 0.45",9.9,−0.7,**13.5**,8.4

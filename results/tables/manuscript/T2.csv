@@ -1,0 +1,6 @@
+Parameter,Value,Parameter,Value
+PV system,"100 kWp, 30°, south; PVGIS 2020",Battery,"150 kWh, 50 kW [75, 300 kWh]"
+Annual PV / load,135.0 / 175.7 MWh,Efficiencies,$η^{c}$ = $η^{d}$ = 0.95
+Import price,0.08 / 0.14 / 0.26 c.u./kWh (23–7 / 7–17 / 17–23 h),State of charge,"10–90%; start, end ≥ 50%"
+Tariff variants,flat 0.15; high-spread 0.05 / 0.13 / 0.32,Throughput cost,0.015 c.u./kWh
+Export price,"0.05 c.u./kWh [0.00, 0.08]",Horizon,"366 days, 1 h steps"

@@ -1,0 +1,7 @@
+Type of error,Pattern of error,Common cause
+Random noise,independent hourly errors,small passing clouds
+Persistent noise,errors lasting several hours,errors in weather models
+Whole-day error,entire day over- or underestimated,misforecast daily cloudiness
+Over-forecast bias,PV consistently overestimated,"model bias, e.g. unmodelled soiling"
+Under-forecast bias,PV systematically underestimated,overly conservative modelling
+Timing error,"right energy, shifted in time",early or late cloud fronts

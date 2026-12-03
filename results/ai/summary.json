@@ -1,0 +1,53 @@
+{
+  "q_chosen_2019": {
+    "DA": 0.45,
+    "MPC": 0.35
+  },
+  "best_nMAE_model_2020": "ML, absolute loss",
+  "best_DA_model_2020": "ML, quantile q=0.45",
+  "best_MPC_model_2020": "ML, quantile q=0.35",
+  "comparison": {
+    "DA": {
+      "best_nMAE_model": "ML, absolute loss",
+      "value_tuned_model": "ML, quantile q=0.45",
+      "diff_value_lost_pct": 0.05234275552191988,
+      "ci": [
+        -0.3422883755038193,
+        0.47146117829254913
+      ]
+    },
+    "MPC": {
+      "best_nMAE_model": "ML, absolute loss",
+      "value_tuned_model": "ML, quantile q=0.35",
+      "diff_value_lost_pct": 0.5255900098104618,
+      "ci": [
+        -0.10443546264991269,
+        1.2278294786953778
+      ]
+    }
+  },
+  "gbm_params": {
+    "max_iter": 400,
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 40,
+    "random_state": 0
+  },
+  "q_grid": [
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5
+  ],
+  "nMAE_exact": {
+    "Persistence": 11.261858380149812,
+    "Smart persistence": 11.26189408946914,
+    "ML, squared loss": 10.453531326212826,
+    "ML, absolute loss": 9.728047006180613,
+    "ML, quantile q=0.35": 10.431030702501165,
+    "ML, quantile q=0.45": 9.855755561016352
+  }
+}

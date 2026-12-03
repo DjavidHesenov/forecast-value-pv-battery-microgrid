@@ -1,0 +1,142 @@
+[
+ {
+  "a": "Persistence",
+  "b": "Smart persistence",
+  "policy": "DA",
+  "diff_pct": 2.69002480106707,
+  "ci": [
+   1.8697923561397052,
+   3.5533203581216233
+  ],
+  "p": 0.0004997501249375312,
+  "significant": true,
+  "p_holm": 0.004997501249375312,
+  "significant_holm": true
+ },
+ {
+  "a": "Persistence",
+  "b": "ML, absolute loss",
+  "policy": "DA",
+  "diff_pct": 3.523228899091577,
+  "ci": [
+   2.5905315819071806,
+   4.510531008079031
+  ],
+  "p": 0.0004997501249375312,
+  "significant": true,
+  "p_holm": 0.004997501249375312,
+  "significant_holm": true
+ },
+ {
+  "a": "ML, absolute loss",
+  "b": "ML, squared loss",
+  "policy": "DA",
+  "diff_pct": -0.5557313662659099,
+  "ci": [
+   -0.9384548422738151,
+   -0.18484617388997007
+  ],
+  "p": 0.001,
+  "significant": true,
+  "p_holm": 0.007,
+  "significant_holm": true
+ },
+ {
+  "a": "ML, absolute loss",
+  "b": "ML, quantile q=0.35",
+  "policy": "DA",
+  "diff_pct": -0.7591740690667669,
+  "ci": [
+   -1.4654490179137327,
+   -0.06500533027250407
+  ],
+  "p": 0.032,
+  "significant": true,
+  "p_holm": 0.128,
+  "significant_holm": false
+ },
+ {
+  "a": "ML, absolute loss",
+  "b": "ML, quantile q=0.45",
+  "policy": "DA",
+  "diff_pct": 0.05234275552191988,
+  "ci": [
+   -0.3422883755038193,
+   0.47146117829254913
+  ],
+  "p": 0.763,
+  "significant": false,
+  "p_holm": 0.763,
+  "significant_holm": false
+ },
+ {
+  "a": "Persistence",
+  "b": "Smart persistence",
+  "policy": "MPC",
+  "diff_pct": 0.5984450033683149,
+  "ci": [
+   0.18380790097811958,
+   1.0403843962771948
+  ],
+  "p": 0.006,
+  "significant": true,
+  "p_holm": 0.036000000000000004,
+  "significant_holm": true
+ },
+ {
+  "a": "Persistence",
+  "b": "ML, absolute loss",
+  "policy": "MPC",
+  "diff_pct": 1.5948521348223372,
+  "ci": [
+   0.8811413937849504,
+   2.340460885114503
+  ],
+  "p": 0.0004997501249375312,
+  "significant": true,
+  "p_holm": 0.004997501249375312,
+  "significant_holm": true
+ },
+ {
+  "a": "ML, absolute loss",
+  "b": "ML, squared loss",
+  "policy": "MPC",
+  "diff_pct": 0.19832744731404076,
+  "ci": [
+   -0.18342799939001056,
+   0.5849088801508423
+  ],
+  "p": 0.325,
+  "significant": false,
+  "p_holm": 0.65,
+  "significant_holm": false
+ },
+ {
+  "a": "ML, absolute loss",
+  "b": "ML, quantile q=0.35",
+  "policy": "MPC",
+  "diff_pct": 0.5255900098104618,
+  "ci": [
+   -0.10443546264991269,
+   1.2278294786953778
+  ],
+  "p": 0.086,
+  "significant": false,
+  "p_holm": 0.258,
+  "significant_holm": false
+ },
+ {
+  "a": "ML, absolute loss",
+  "b": "ML, quantile q=0.45",
+  "policy": "MPC",
+  "diff_pct": 0.4194429929962351,
+  "ci": [
+   0.06310094122921404,
+   0.8318611361099205
+  ],
+  "p": 0.022,
+  "significant": true,
+  "p_holm": 0.10999999999999999,
+  "significant_holm": false
+ }
+]

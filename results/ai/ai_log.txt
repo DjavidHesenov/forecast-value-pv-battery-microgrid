@@ -1,0 +1,73 @@
+    year                model  nMAE_pct  nRMSE_pct  nME_pct  DA_value_lost_pct  MPC_value_lost_pct
+0   2019          Persistence     11.21      18.43    -0.09              16.64               10.69
+1   2019    Smart persistence     11.27      17.30    -0.11              14.00                9.53
+2   2019     ML, squared loss     10.59      15.10    -0.10              13.41                8.46
+3   2019    ML, absolute loss      9.80      15.23     0.57              12.86                9.03
+4   2019  ML, quantile q=0.20     12.58      18.67    -8.86              15.86                8.49
+5   2019  ML, quantile q=0.25     11.61      17.44    -6.91              14.53                8.29
+6   2019  ML, quantile q=0.30     11.00      16.63    -5.31              13.98                8.33
+7   2019  ML, quantile q=0.35     10.37      15.84    -3.76              13.30                8.19
+8   2019  ML, quantile q=0.40     10.13      15.47    -1.94              12.75                8.32
+9   2019  ML, quantile q=0.45      9.89      15.28    -0.81              12.70                8.59
+10  2019  ML, quantile q=0.50      9.80      15.23     0.57              12.86                9.03
+chosen q (2019): 0.45 0.35
+   year                model  nMAE_pct  nRMSE_pct  nME_pct  DA_value_lost_pct  MPC_value_lost_pct
+0  2020          Persistence     11.26      18.57    -0.02              17.04               10.44
+1  2020    Smart persistence     11.26      17.39    -0.03              14.35                9.84
+2  2020     ML, squared loss     10.45      14.98    -0.27              14.07                8.64
+3  2020    ML, absolute loss      9.73      15.08     0.68              13.51                8.84
+4  2020  ML, quantile q=0.35     10.43      15.95    -3.57              14.27                8.32
+5  2020  ML, quantile q=0.45      9.86      15.23    -0.72              13.46                8.42
+{
+  "q_chosen_2019": {
+    "DA": 0.45,
+    "MPC": 0.35
+  },
+  "best_nMAE_model_2020": "ML, absolute loss",
+  "best_DA_model_2020": "ML, quantile q=0.45",
+  "best_MPC_model_2020": "ML, quantile q=0.35",
+  "comparison": {
+    "DA": {
+      "best_nMAE_model": "ML, absolute loss",
+      "value_tuned_model": "ML, quantile q=0.45",
+      "diff_value_lost_pct": 0.05234275552191988,
+      "ci": [
+        -0.3422883755038193,
+        0.47146117829254913
+      ]
+    },
+    "MPC": {
+      "best_nMAE_model": "ML, absolute loss",
+      "value_tuned_model": "ML, quantile q=0.35",
+      "diff_value_lost_pct": 0.5255900098104618,
+      "ci": [
+        -0.10443546264991269,
+        1.2278294786953778
+      ]
+    }
+  },
+  "gbm_params": {
+    "max_iter": 400,
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 40,
+    "random_state": 0
+  },
+  "q_grid": [
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5
+  ],
+  "nMAE_exact": {
+    "Persistence": 11.261858380149812,
+    "Smart persistence": 11.26189408946914,
+    "ML, squared loss": 10.453531326212826,
+    "ML, absolute loss": 9.728047006180613,
+    "ML, quantile q=0.35": 10.431030702501165,
+    "ML, quantile q=0.45": 9.855755561016352
+  }
+}

@@ -1,0 +1,6 @@
+Approach,Use of forecasts,Constraints,Main limitation
+Deterministic MPC [@hu2024empc],"point forecast, re-planned at each step","explicit, hard",no risk model; follows forecast bias
+Stochastic / robust MPC [@mesbah2016],"scenarios, chance constraints, uncertainty sets","explicit, probabilistic or worst case",needs calibrated uncertainty; cost grows with scenarios
+Deep RL [@perera2021],"implicit, learned from data or a simulator",soft (penalties),"safety, sample efficiency, simulation-to-reality gap"
+"Safe / constrained RL [@ye2023,su2025]",implicit,"constrained MDP, safety layer",guarantees mostly shown in simulation
+"Decision-focused forecasting [@mandi2024,zhang2026dfl]",trained on downstream decision cost,through the embedded optimizer,bilevel or differentiable training; tied to one decision model
